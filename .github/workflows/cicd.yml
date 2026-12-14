@@ -9,19 +9,18 @@ jobs:
     steps:
       - name: clone the code
         run: echo "cloning"
-    build:
-      runs-on: ubuntu-latest
-      steps:
-        - name: build using docker 
-          run: echo "building"
-    test:
-      runs-on: ubuntu:latest
-      steps:
-        - name: runing
-          run: echo "running"
-
-    deploy:
-      runs-on: ubuntu-latest
-      steps:
-        - name: delpoying the code
-          run: echo "delpoying"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build using docker 
+        run: echo "building"
+  test:
+    runs-on: ubuntu:latest
+    steps:
+      - name: runing
+        run: echo "running"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: delpoying the code
+        run: echo "delpoying"
