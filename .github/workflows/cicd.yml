@@ -1,26 +1,29 @@
-name: cicd
+name: CI/CD
 
 on:
-  workflow_dispatch
+  workflow_dispatch:
 
 jobs:
   code:
-    runs-on: ubntu-latest
+    runs-on: ubuntu-latest
     steps:
-      - name: clone the code
-        run: echo "cloning"
+      - name: Clone the code
+        run: echo "Cloning"
+
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: build using docker 
-        run: echo "building"
+      - name: Build using Docker
+        run: echo "Building"
+
   test:
-    runs-on: ubuntu:latest
+    runs-on: ubuntu-latest
     steps:
-      - name: runing
-        run: echo "running"
+      - name: Running tests
+        run: echo "Running tests"
+
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: delpoying the code
-        run: echo "delpoying"
+      - name: Deploy the code
+        run: echo "Deploying"
